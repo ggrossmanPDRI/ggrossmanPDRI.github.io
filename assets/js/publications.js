@@ -2,26 +2,20 @@
   // Minimal sample data (add the rest yourself)
   const PUBLISHED = [
     {
-      id: 53,
+      id: 54,
       year: 2026,
-      title: "Can Community Policing Improve Police-Community Relations in a Low-Income Country Setting?",
-      authors: "Robert A. Blair, Guy Grossman, and Anna M. Wilke",
-      journal: "World Development",
-      volume: "208: 107502",
-      status: "",
-      categories: ['Governance', 'Conflict'],
-      abstract: "Community-oriented policing (COP) is one of the most widely touted mechanisms for building bridges between police forces and the communities they serve.  But evidence on the effectiveness of COP is surprisingly scant. We present results from one of the first randomized controlled trials to evaluate the impact of COP in the Global South. The COP initiative we study was locally designed and funded by the Ugandan government. Contrary to our expectations, we find no evidence that the program reduced crime, enhanced citizens’ perceptions of safety, improved their attitudes towards the police, increased crime reporting, or strengthened other norms of citizen cooperation with the police.   Nor do we find evidence that the program generated greater empathy or accountability among participating police officers themselves. We explore a variety of potential explanations for these null results, including both supply-side factors (e.g., resource constraints within the Ugandan police force) and demand-side factors (e.g., citizens’ fear of engaging with the police). We find no evidence that overcoming these obstacles would make COP more effective.  Taken together, our findings point to potential limitations of COP in low-income countries.",
+      title: "The Credibility Revolution in Political Science",
+      authors: "Carolina Torreblanca, William Dinneen, Guy Grossman and Yiqing Xu",
+      journal: "American Political Science Review",
+      status: "forthcoming",
+      categories: ['Knowledge Production'],
+      abstract: "How has the credibility revolution reshaped political science? We address this question by using a large language model to classify 91,632 articles published between 2003 and 2023 across 174 political science journals, focusing on causal research designs, transparency practices, and citation patterns. Design-based studies—research strategies that explicitly a research design and the assumptions required for causal identification—have become increasingly common, displacing regression-based analyses that rely primarily on modeling assumptions. Yet as of 2023, studies without an explicit identification strategy still constitute nearly 40% of empirical quantitative work. Within design-based research, survey experiments dominate, while field experiments and quasi-experimental approaches have grown more modestly. Transparency practices such as placebo tests and power analysis remain rare. Design-based studies are concentrated in top journals and among authors at highly ranked institutions, and enjoy a persistent citation premium. The credibility revolution has meaningfully reshaped the discipline, though unevenly and incompletely",
       links: {
-        webpage: "https://www.sciencedirect.com/science/article/pii/S0305750X26001920",
-        pdf: "/assets/pdf/2026_BGW_WD.pdf",
-        appendix: "https://ars.els-cdn.com/content/image/1-s2.0-S0305750X26001920-mmc1.pdf",
-        replication: "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/DK9X4U",
-        bibtex: `@article{blair2026community,
-  title={Can Community Policing Improve Police-Community Relations in a Low-Income Country Setting?},
-  author={Blair, Robert A. and Grossman, Guy and Wilke, Anna M.},
-  journal={World Development},
-  volume={208},
-  pages={107502},
+        pdf: "https://osf.io/preprints/socarxiv/w2kmc_v4",
+        bibtex: `@article{torreblanca2026credibility,
+  title={The Credibility Revolution in Political Science},
+  author={Torreblanca, Carolina and Dinneen, William and Grossman, Guy and Xu, Yiqing},
+  journal={American Political Science Review},
   year={2026}
 }`
       }
@@ -65,6 +59,31 @@
   title={Political Science Under Pressure: Competition and Collaboration in a Growing Discipline, 2003-2023},
   author={Grossman, Guy and Dinneen, William and Torreblanca, Carolina},
   journal={Perspectives on Politics},
+  year={2026}
+}`
+      }
+    },
+    {
+      id: 53,
+      year: 2026,
+      title: "Can Community Policing Improve Police-Community Relations in a Low-Income Country Setting?",
+      authors: "Robert A. Blair, Guy Grossman, and Anna M. Wilke",
+      journal: "World Development",
+      volume: "208: 107502",
+      status: "",
+      categories: ['Governance', 'Conflict'],
+      abstract: "Community-oriented policing (COP) is one of the most widely touted mechanisms for building bridges between police forces and the communities they serve.  But evidence on the effectiveness of COP is surprisingly scant. We present results from one of the first randomized controlled trials to evaluate the impact of COP in the Global South. The COP initiative we study was locally designed and funded by the Ugandan government. Contrary to our expectations, we find no evidence that the program reduced crime, enhanced citizens’ perceptions of safety, improved their attitudes towards the police, increased crime reporting, or strengthened other norms of citizen cooperation with the police.   Nor do we find evidence that the program generated greater empathy or accountability among participating police officers themselves. We explore a variety of potential explanations for these null results, including both supply-side factors (e.g., resource constraints within the Ugandan police force) and demand-side factors (e.g., citizens’ fear of engaging with the police). We find no evidence that overcoming these obstacles would make COP more effective.  Taken together, our findings point to potential limitations of COP in low-income countries.",
+      links: {
+        webpage: "https://www.sciencedirect.com/science/article/pii/S0305750X26001920",
+        pdf: "/assets/pdf/2026_BGW_WD.pdf",
+        appendix: "https://ars.els-cdn.com/content/image/1-s2.0-S0305750X26001920-mmc1.pdf",
+        replication: "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/DK9X4U",
+        bibtex: `@article{blair2026community,
+  title={Can Community Policing Improve Police-Community Relations in a Low-Income Country Setting?},
+  author={Blair, Robert A. and Grossman, Guy and Wilke, Anna M.},
+  journal={World Development},
+  volume={208},
+  pages={107502},
   year={2026}
 }`
       }
@@ -1312,24 +1331,6 @@ year = {2006}
   ];
 
   const WORKING = [
-    {
-      id: 5,
-      title: "The Credibility Revolution in Political Science",
-      authors: "Carolina Torreblanca, William Dinneen, Guy Grossman and Yiqing Xu",
-      status: "revise and resubmit",
-      categories: ['Knowledge Production'],
-      abstract: "How has the credibility revolution reshaped political science? We address this question by using a large language model to classify 91,632 articles published between 2003 and 2023 across 174 political science journals, focusing on causal research designs, transparency practices, and citation patterns. Design-based studies—research strategies that explicitly a research design and the assumptions required for causal identification—have become increasingly common, displacing regression-based analyses that rely primarily on modeling assumptions. Yet as of 2023, studies without an explicit identification strategy still constitute nearly 40% of empirical quantitative work. Within design-based research, survey experiments dominate, while field experiments and quasi-experimental approaches have grown more modestly. Transparency practices such as placebo tests and power analysis remain rare. Design-based studies are concentrated in top journals and among authors at highly ranked institutions, and enjoy a persistent citation premium. The credibility revolution has meaningfully reshaped the discipline, though unevenly and incompletely",
-      links: {
-        pdf: "https://osf.io/preprints/socarxiv/w2kmc_v4",
-        bibtex: `@unpublished{grossman2024credibility,
-  title={The Credibility Revolution in Political Science},
-  author={Torreblanca, Carolina and Dinneen, William and Grossman, Guy and Xu, Yiqing},
-  note={Under review},
-  year={2025}
-}`
-      }
-    },
-
     {
       id: 7,
       title: "Cutting humanitarian aid raises debt and lowers schooling without building refugees' self-reliance",
