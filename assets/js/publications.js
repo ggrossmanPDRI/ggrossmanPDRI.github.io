@@ -2,8 +2,33 @@
   // Minimal sample data (add the rest yourself)
   const PUBLISHED = [
     {
+      id: 55,
+      year: 2027,
+      title: "Reply to Paul Bertin: The Problem with Overmatching and Sample Selection Bias",
+      authors: "Lluís Danús, William Dinneen, Carolina Torreblanca, Guy Grossman, and Sandra González-Bailón",
+      journal: "Proceedings of the National Academy of Sciences",
+      volume: "124(1): e2637743123",
+      status: "",
+      categories: ['Knowledge Production'],
+      abstract: "",
+      links: {
+        webpage: "https://doi.org/10.1073/pnas.2637743123",
+        pdf: "/assets/pdf/2026_Danus_PNAS_reply.pdf",
+        bibtex: `@article{danus2027reply,
+  title={Reply to Paul Bertin: The problem with overmatching and sample selection bias},
+  author={Danús, Lluís and Dinneen, William and Torreblanca, Carolina and Grossman, Guy and González-Bailón, Sandra},
+  journal={Proceedings of the National Academy of Sciences},
+  volume={124},
+  number={1},
+  pages={e2637743123},
+  year={2027},
+  doi={10.1073/pnas.2637743123}
+}`
+      }
+    },
+    {
       id: 54,
-      year: 2026,
+      year: 2027,
       title: "The Credibility Revolution in Political Science",
       authors: "Carolina Torreblanca, William Dinneen, Guy Grossman and Yiqing Xu",
       journal: "American Political Science Review",
@@ -22,7 +47,7 @@
     },
     {
       id: 52,
-      year: 2026,
+      year: 2027,
       title: "Calculation and Conscience: Motivations for the Substantive Representation of Ethnic Minorities",
       authors: "Stephanie Zonszein, Apurav Yash Bhatiya, William Dinneen, and Guy Grossman",
       journal: "British Journal of Political Science",
@@ -43,7 +68,7 @@
     },
 	{
       id: 49,
-      year: 2026,
+      year: 2027,
       title: "Political Science Under Pressure: Competition and Collaboration in a Growing Discipline, 2003-2023",
       authors: "Guy Grossman, William Dinneen and Carolina Torreblanca",
       journal: "Perspectives on Politics",
